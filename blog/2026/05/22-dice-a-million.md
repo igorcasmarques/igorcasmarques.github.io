@@ -2,7 +2,7 @@
 title: Dice a Million
 description: Behold the rise of the balatrolike.
 slug: dice-a-million
-tags: [video games, roguelike, review]
+tags: [video games, roguelike, review, dice a million]
 image: https://res.cloudinary.com/dopnll2lm/image/upload/v1779397611/Screenshot_2026-05-21_165419_hscy3q.png
 hide_table_of_contents: false
 ---

@@ -12,17 +12,17 @@ sidebar_position: 0
 
 I'm a writer from Ottawa, Canada 🇨🇦
 
-I have over 14 years of experience in information development and communicating complex ideas in simple, clear language.
+I have over 15 years of experience in information development and communicating complex ideas in simple, clear language.
 
-Download my [one-page resume](@site/static/resume/igor-marques-resume.pdf) or keep reading to learn more about me.
+Download my [two-page resume](@site/static/resume/igor-marques-resume.pdf) or keep reading to learn more about me.
 
-## Communications Officer
+## Communications Specialist
 
-**Duration**: Dec 2024-Present   
-**Employer**: [Algonquin College](https://www.algonquincollege.com/) ([Advancement & Strategy](https://www.algonquincollege.com/advancement/about-us/))    
+**Duration**: Dec 2024–Present   
+**Employer**: [Algonquin College](https://www.algonquincollege.com/) ([External Relations & Strategy](https://www.algonquincollege.com/advancement/about-us/))    
 **Location**: Ottawa, ON
 
-- Plan and develop web- and print-based communications materials for the [Vice President, Advancement and Strategy](https://www.algonquincollege.com/advancement/vps-office/) and their team
+- Plan and develop web- and print-based communications materials for the [Vice President, External Relations and Strategy](https://www.algonquincollege.com/advancement/vps-office/) and their team
   - Materials include [press releases](https://www.algonquincollege.com/news/2025/12/18/ford-of-canada-fuels-electric-vehicle-training-at-algonquin-college/), [websites](https://www.algonquincollege.com/advancement/featured-funds/), [reports](https://www.algonquincollege.com/advancement/files/2025/06/2024-2025-Donor-Report-Algonquin-College.pdf), proposals, forms, newsletters, social media posts, email campaigns, speeches, graphic assets, etc.
 - Use MS Office, Adobe Suite, and WordPress to create and distribute original content
 - Design brand-compliant templates for proposals, reports, forms, and letters
@@ -31,7 +31,7 @@ Download my [one-page resume](@site/static/resume/igor-marques-resume.pdf) or ke
 
 ## Technical Writer
 
-**Duration**: May 2024-Dec 2024 (Contract)   
+**Duration**: May 2024–Dec 2024 (Contract)   
 **Employer**: [Algonquin College](https://www.algonquincollege.com/) ([R3 Project](https://www.algonquincollege.com/r3/r3-project/))    
 **Location**: Ottawa, ON
 
@@ -42,7 +42,7 @@ Download my [one-page resume](@site/static/resume/igor-marques-resume.pdf) or ke
 
 ## College Instructor
 
-**Duration**: Jan 2023-Apr 2023 (Contract)   
+**Duration**: Jan 2023–Apr 2023 (Contract)   
 **Employer**: [Red Deer Polytechnic](https://rdpolytech.ca/)  
 **Location**: Red Deer, AB
 
@@ -52,7 +52,7 @@ Download my [one-page resume](@site/static/resume/igor-marques-resume.pdf) or ke
 
 ## Assistant Professor
 
-**Duration**: Mar 2021-Jan 2023   
+**Duration**: Mar 2021–Jan 2023   
 **Employer**: [Universidad Austral de Chile](https://arquitectura-artes.uach.cl/escuela-de-artes-musicales-y-sonoras/)  
 **Location**: Valdivia, Chile
 
@@ -65,7 +65,7 @@ Download my [one-page resume](@site/static/resume/igor-marques-resume.pdf) or ke
 
 ## Clinical Assistant Professor
 
-**Duration**: Aug 2015-Jun 2019 (Graduate Assistant), Aug 2019-Jun 2020 (Clinical Assistant Professor)  
+**Duration**: Aug 2015–Jun 2019 (Graduate Assistant), Aug 2019-Jun 2020 (Clinical Assistant Professor)  
 **Employer**: [University at Buffalo](https://arts-sciences.buffalo.edu/music.html)  
 **Location**: Buffalo, NY
 - Published an [essay](https://ojs.library.osu.edu/index.php/engagingstudents/article/view/7694/6331) on the experience of teaching 17 courses in 13 terms
@@ -76,7 +76,7 @@ Download my [one-page resume](@site/static/resume/igor-marques-resume.pdf) or ke
 
 ## Graduate Assistant
 
-**Duration**: Aug 2013-May 2015   
+**Duration**: Aug 2013–May 2015   
 **Employer**: [University of Utah](https://arts-sciences.buffalo.edu/music.html)  
 **Location**: Salt Lake City, UT
 
