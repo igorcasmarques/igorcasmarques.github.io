@@ -28,7 +28,7 @@ Some people got defensive. They didn't appreciate the implication that Classical
 
 >It IS a classical masterpiece. Just because it's from a video game doesn't invalidate it in any way.
 
-It's a bold assertion. Vega's theme, a "Classical masterpiece"? Like, comparable to Tárrega's *Recuerdos de la Alhambra*? Or Albéniz's *Asturias*?
+It's a bold assertion. Vega's theme, a classic (sic) masterpiece? Like, comparable to Tárrega's *Recuerdos de la Alhambra*? Or Albéniz's *Asturias*?
 
 I don't know about that.
 

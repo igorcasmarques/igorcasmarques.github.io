@@ -16,24 +16,26 @@ I have over 15 years of experience in information development and communicating 
 
 Download my [two-page resume](@site/static/resume/igor-marques-resume.pdf) or keep reading to learn more about me.
 
-## Communications Specialist
+## Philanthropic Engagement Advisor
 
 **Duration**: Dec 2024–Present   
 **Employer**: [Algonquin College](https://www.algonquincollege.com/) ([External Relations & Strategy](https://www.algonquincollege.com/advancement/about-us/))    
-**Location**: Ottawa, ON
+**Location**: Ottawa, ON  
+**Promoted from**: Communications Officer (Dec 2024–Dec 2026)
 
 - Plan and develop web- and print-based communications materials for the [Vice President, External Relations and Strategy](https://www.algonquincollege.com/advancement/vps-office/) and their team
   - Materials include [press releases](https://www.algonquincollege.com/news/2025/12/18/ford-of-canada-fuels-electric-vehicle-training-at-algonquin-college/), [websites](https://www.algonquincollege.com/advancement/featured-funds/), [reports](https://www.algonquincollege.com/advancement/files/2025/06/2024-2025-Donor-Report-Algonquin-College.pdf), proposals, forms, newsletters, social media posts, email campaigns, speeches, graphic assets, etc.
 - Use MS Office, Adobe Suite, and WordPress to create and distribute original content
 - Design brand-compliant templates for proposals, reports, forms, and letters
 - Manage an intense workload with dozens of simultaneous deliverables and competing deadlines
-- Assist in planning, coordinating, and recording major events, such as the [annual donor reception](https://algonquincollege.my.site.com/myacemployee/s/news-detail?c__id=a3hOG000002KaPZYA0)
+- Assist in planning, coordinating, and recording major events, such as the annual [donor reception](https://www.algonquincollege.com/advancement/donor-appreciation-reception/)
 
-## Technical Writer
+## Multimedia Officer
 
 **Duration**: May 2024–Dec 2024 (Contract)   
 **Employer**: [Algonquin College](https://www.algonquincollege.com/) ([R3 Project](https://www.algonquincollege.com/r3/r3-project/))    
-**Location**: Ottawa, ON
+**Location**: Ottawa, ON  
+**Promoted from**: Technical Writer (May 2024–Aug 2024)
 
 - Develop [interactive, gamified, and story-centred technical content](https://www.algonquincollege.com/r3/play-a-thesis-sm-game-and-see-how-quickly-you-can-update-a-person-record/), including [web articles](https://www.algonquincollege.com/r3/news-events/) and email announcements, that attracted 30,000 visits and 37% more visitors to the team's website in 2024
 - Created, edited, and professionally narrated over 800 slides of Adobe Captivate slides for eLearning and corporate training materials

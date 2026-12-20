@@ -2,5 +2,6 @@
     "cSpell.language": "en,en-CA",
     "cSpell.words": [
         "Photoshop"
-    ]
+    ],
+    "python.terminal.useEnvFile": true
 }
