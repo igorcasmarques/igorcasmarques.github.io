@@ -3,7 +3,7 @@ title: Manual de Carreño
 description: The dos and don'ts of Latin American etiquette.
 slug: manual-de-carreno
 tags: [culture, etiquette, carreño, manners]
-image: https://res.cloudinary.com/dopnll2lm/image/upload/v1787327661/black-hole-in-dice-a-million_euh0dr.png
+image: https://res.cloudinary.com/dopnll2lm/image/upload/v1797795988/carreno-2_xa8fvg.png
 hide_table_of_contents: false
 ---
 
