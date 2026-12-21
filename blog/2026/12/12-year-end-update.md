@@ -11,7 +11,7 @@ I started this blog with the goal of expressing my thoughts. I needed an outlet.
 
 <!-- truncate -->
 
-Posting has been consistent, but that's OK. I knew it was going to be like that from the get-go. It's hard to stay motivated when you write to the ether, and the ether doesn't respond. But one writes not because he is appreciated for it, but because he cannot imagine himself not writing. So I write.
+Posting has been inconsistent, but that's OK. I knew it was going to be like that from the get-go. It's hard to stay motivated when you write to the ether, and the ether doesn't respond. But one writes not because he is appreciated for it, but because he cannot imagine himself not writing. So I write.
 
 2026 has been a good but challenging year. I've played video games, attended concerts, written a lot (mostly not here), spent time with the family, and after some ups and downs at work, I'm ending the year with a promotion.
 
