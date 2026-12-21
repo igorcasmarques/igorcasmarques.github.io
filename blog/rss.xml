@@ -4,17 +4,73 @@
         <title>Igor Marques Blog</title>
         <link>https://igorcasmarques.github.io/blog</link>
         <description>Igor Marques Blog</description>
-        <lastBuildDate>Sun, 26 Jul 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
+        <item>
+            <title><![CDATA[Combolands]]></title>
+            <link>https://igorcasmarques.github.io/blog/combolands</link>
+            <guid>https://igorcasmarques.github.io/blog/combolands</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Lovely turn-based city building game with a roguelike twist.]]></description>
+            <content:encoded><![CDATA[<p><a href="https://combolands.wiki/" target="_blank" rel="noopener noreferrer" class="">Combolands</a> is a lovely turn-based city building game with a roguelike twist.</p>
+<p>Here's the gist. Each turn, you place 1 of 3 random buildings on the map. Each building has different abilities and contributes points to your score. True to form, the fun is in synergizing buildings and the surrounding terrain to make combos.</p>
+<p>You have eight turns to reach a minimum score. If you do it, you advance to the next eight-turn round, where the score requirement is higher. Otherwise, you lose and have to start all over.</p>
+<figure class="blog-figure"><img alt="Screenshot of Combolands." src="https://res.cloudinary.com/dopnll2lm/image/upload/v1797823269/combolands_b7snxa.png"><figcaption>A winning run focused on martial- and maritime-type buildings.</figcaption></figure>
+<p>Combolands has a wealth of extra mechanics that add a lot of depth to the gameplay:</p>
+<ul>
+<li class="">Heirlooms and the city council give passive modifiers and other bonuses.</li>
+<li class="">Blueprints allow you to build more than one building per turn.</li>
+<li class="">Potions allow you to bend the rules of the game.</li>
+<li class="">Hazards keep gameplay challenging as you master the game.</li>
+<li class="">Metaprogression keeps you coming back to unlock more buildings, including secret ones.</li>
+</ul>
+<p>A successful run consists of nine rounds. If you win the run, your city becomes a metropolis.</p>
+<p>You can keep going after this point in the endless mode. The score requirement keeps going up until you reach the megalopolis stage, where the game tells you it might behave erratically because of all the crazy math. That's as far as I've made it because it gets a little repetitive after this point.</p>
+<p>It took me 50–55 hours to 100% the game. Highly recommend it.</p>]]></content:encoded>
+            <category>video games</category>
+            <category>roguelike</category>
+            <category>review</category>
+            <category>combolands</category>
+        </item>
+        <item>
+            <title><![CDATA[Year-end update]]></title>
+            <link>https://igorcasmarques.github.io/blog/year-end-update-2026</link>
+            <guid>https://igorcasmarques.github.io/blog/year-end-update-2026</guid>
+            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Ups and downs, lefts and rights.]]></description>
+            <content:encoded><![CDATA[<p>I started this blog with the goal of expressing my thoughts. I needed an outlet. I don't have social media, and friends are hard to come by in your late 30s. Especially friends with the same niche interests as mine. So I saddled you, my dear and most likely non-existent reader, with these posts.</p>
+<p>Posting has been consistent, but that's OK. I knew it was going to be like that from the get-go. It's hard to stay motivated when you write to the ether, and the ether doesn't respond. But one writes not because he is appreciated for it, but because he cannot imagine himself not writing. So I write.</p>
+<p>2026 has been a good but challenging year. I've played video games, attended concerts, written a lot (mostly not here), spent time with the family, and after some ups and downs at work, I'm ending the year with a promotion.</p>
+<p>One of the highlights of the year has been becoming a Canadian citizen. Then, as soon as I was in possession of my Canadian passport, going to Texas for the first time to visit my sister.</p>
+<figure class="blog-figure"><img alt="Water tower in Hutto, TX." src="https://res.cloudinary.com/dopnll2lm/image/upload/v1797824855/hutto-water-tower_aamah6.jpg"><figcaption>Water tower in Hutto, TX.</figcaption></figure>]]></content:encoded>
+            <category>musings</category>
+        </item>
+        <item>
+            <title><![CDATA[View from an airplane]]></title>
+            <link>https://igorcasmarques.github.io/blog/airplane-view</link>
+            <guid>https://igorcasmarques.github.io/blog/airplane-view</guid>
+            <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[People are like ants from above.]]></description>
+            <content:encoded><![CDATA[<p>I was a child, maybe ten years old, when I travelled by airplane for the first time. I remember looking down at the city and being impressed by how small people looked from up above. That made me feel sorry for them. I could see how small their lives were, limited to an incessant to-and-fro between places that were all within my field of view.</p>
+<p>Thank goodness I was not like them. I was living a <em>big</em> life. I was going on an adventure. I was broadening my horizons. I was worldly.</p>
+<figure class="blog-figure"><img alt="Airplane flying overhead." src="https://res.cloudinary.com/dopnll2lm/image/upload/v1797826490/20261010_125515_1_ma69tw.jpg"><figcaption>Because I live close to the airport, airplanes flying low are a common sight here.</figcaption></figure>
+<p>Nowadays, I feel pretty much the opposite. The people on the ground, the people I used to think were stuck in their ruts, they are the ones who are truly <em>living</em>. They're down there, pursuing their dreams, learning stuff, working, growing, dealing with hardship, forming meaningful relationships, doing everything that life consists of.</p>
+<p>Us in the sky, we're on a hiatus from living. Wherever we're going, it's an entr'acte. Which is why I'm so skeptical of the whole "finding yourself through travelling" bullshit. Enlightenment is found not in tourism, but in the pressures and disappointments of your normal-ass life.</p>]]></content:encoded>
+            <category>airplane</category>
+            <category>musings</category>
+            <category>travel</category>
+        </item>
         <item>
             <title><![CDATA[Black hole]]></title>
             <link>https://igorcasmarques.github.io/blog/black-hole</link>
             <guid>https://igorcasmarques.github.io/blog/black-hole</guid>
             <pubDate>Sun, 26 Jul 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[I see the event horizon. It's made of dice.]]></description>
-            <content:encoded><![CDATA[<p>A few months ago, I reviewed <a class="" href="https://igorcasmarques.github.io/blog/dice-a-million">Dice a Million</a>. It's not a perfect game, but I haven't been able to stop playing it. I've been getting better and better at it, and I've just reached <strong><a href="https://www.reddit.com/r/balatro/comments/1fnjdxy/what_exactly_does_naneinf_mean/" target="_blank" rel="noopener noreferrer" class="">NaNeinf</a></strong> (i.e., not a number to the power of infinity) for the first time.</p>
+            <content:encoded><![CDATA[<p>A few months ago, I reviewed <a class="" href="https://igorcasmarques.github.io/blog/dice-a-million"><em>Dice a Million</em></a>. It's not a perfect game, but I haven't been able to stop playing it. I've "beat" the game's true boss once, scored "infinity" pips (no joke, see below), and I can say that the more you play, the better you get, the more fun it is.</p>
+<p>The secret, I believe, is to keep your bag of dice to a minimum to increase synergies between dice while strategizing add-value with multiply between dice and rings.</p>
+<p>My goal is to 100% it. I've been getting better and better at it, and I've just reached <strong><a href="https://www.reddit.com/r/balatro/comments/1fnjdxy/what_exactly_does_naneinf_mean/" target="_blank" rel="noopener noreferrer" class="">NaNeinf</a></strong> (i.e., not a number to the power of infinity) for the first time.</p>
 <p>Then I somehow created a black hole with a bunch of magnetic dice. Tons and tons of dice converging into one infinitesimal point to generate infinite pips. Trippy. Almost crashed the game.</p>
 <iframe class="youtube-video" src="https://www.youtube.com/embed/l6m3EytotT8" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>]]></content:encoded>
             <category>video games</category>
@@ -90,13 +146,13 @@
             <guid>https://igorcasmarques.github.io/blog/dice-a-million</guid>
             <pubDate>Fri, 22 May 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[Behold the rise of the balatrolike.]]></description>
-            <content:encoded><![CDATA[<p>After sinking 150 hours into <a class="" href="https://igorcasmarques.github.io/blog/balatro">Balatro</a> and finally beating a deck on the hardest difficulty, I realized I really, <em>really</em> like roguelike games. Steam must have realized this too because they started recommending me roguelikes like crazy.</p>
-<p>One of these games was <a href="https://store.steampowered.com/app/3430340/Dice_A_Million/" target="_blank" rel="noopener noreferrer" class="">Dice a Million</a>, a "balatrolike" with dice.</p>
+            <content:encoded><![CDATA[<p>After sinking 150 hours into <a class="" href="https://igorcasmarques.github.io/blog/balatro"><em>Balatro</em></a> and finally beating a deck on the hardest difficulty, I realized I really, <em>really</em> like roguelike games. Steam must have realized this too because they started recommending me roguelikes like crazy.</p>
+<p>One of these games was <a href="https://store.steampowered.com/app/3430340/Dice_A_Million/" target="_blank" rel="noopener noreferrer" class=""><em>Dice a Million</em></a>, a "balatrolike" with dice.</p>
 <figure class="blog-figure"><img src="https://res.cloudinary.com/dopnll2lm/image/upload/v1779397611/Screenshot_2026-05-21_165419_hscy3q.png"><figcaption>Dice a Million</figcaption></figure>
-<p>Dice a Million's core mechanic is simple. Roll a number of dice and add their numbers. Repeat this a few times per round. If the sum of the rolled dice reaches the round's passing score, you clear the round and move on to the next round, where the passing score is higher.</p>
+<p><em>Dice a Million</em>'s core mechanic is simple. Roll a number of dice and add their numbers. Repeat this a few times per round. If the sum of the rolled dice reaches the round's passing score, you clear the round and move on to the next round, where the passing score is higher.</p>
 <p>Between rounds, you're given opportunities to improve your dice. You can get more dice, buy cards for special effects, wear rings that improve rolls, get stamps that multiply certain numbers, etc. Then, every seventh round you find a boss that tests how well you've built your deck of cards—er, I mean, your <em>bag of dice</em>.</p>
-<p>In theory, that sounds a lot like Balatro. But Dice a Million has a serious balance problem. Difficulty ramps up exponentially and often unexpectedly, so much so that some bosses feel straight up unfair. Sometimes I can score millions of points, sometimes I can barely clear the first levels. It's hard to feel in control.</p>
-<p>If you like Balatro, Dice a Million will scratch that itch, but wait until it's on sale to buy it.</p>]]></content:encoded>
+<p>In theory, that sounds a lot like <em>Balatro</em>. But <em>Dice a Million</em> has a serious balance problem. Difficulty ramps up exponentially and often unexpectedly, so much so that some bosses feel straight up unfair. Sometimes I can score millions of points, sometimes I can barely clear the first levels. It's hard to feel in control.</p>
+<p>If you like <em>Balatro</em>, <em>Dice a Million</em> will scratch that itch, but wait until it's on sale to buy it.</p>]]></content:encoded>
             <category>video games</category>
             <category>roguelike</category>
             <category>review</category>
@@ -333,62 +389,6 @@
             <category>ottawa</category>
             <category>music</category>
             <category>nac</category>
-        </item>
-        <item>
-            <title><![CDATA[Stanley's Farm]]></title>
-            <link>https://igorcasmarques.github.io/blog/stanleys-farm</link>
-            <guid>https://igorcasmarques.github.io/blog/stanleys-farm</guid>
-            <pubDate>Sun, 08 Mar 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[A visit to a sugar bush in late winter.]]></description>
-            <content:encoded><![CDATA[<p>This weekend, I visited <a href="https://stanleysfarm.com/" target="_blank" rel="noopener noreferrer" class="">Stanley's Olde Maple Lane Farm</a> with my family. The farm's located in Edwards, a rural community south of Ottawa, which I'd never been to before. It was 8°C and rainy, but we had a good time.</p>
-<p>Stanley's main attraction is their sugar bush, which visitors can go through on a tractor ride. The ride was lovely and took a good 15 minutes. It went around much of the farm, not just through the sugar bush, and took us by the fields where the animals were. We saw horses, cows, donkeys, and sheep.</p>
-<figure class="blog-figure"><img src="https://res.cloudinary.com/dopnll2lm/image/upload/v1773007912/20260307_131748_cot1rx.jpg"><figcaption>Detail from a mural at the farm. Love the art style.</figcaption></figure>
-<p>We also saw animals at the barn. There was a two-day-old calf suckling nonstop. The calf's tail was up, which we were told was a sign of happiness. And there was a very pregnant ewe lying down in her stall. We could see the lamb(s) kicking inside her. She looked exhausted, but was still a few weeks away from lambing.</p>
-<p>There were walking paths through the sugar bush, but we didn't take them. We were a little pressed for time and did not dress appropriately for trudging through the mud and melting snow. We were also a little let down that we couldn't collect sap from the tapped trees like they let guests do at <a href="https://thelogfarm.com/" target="_blank" rel="noopener noreferrer" class="">The Log Farm</a>.</p>
-<figure class="blog-figure"><img src="https://res.cloudinary.com/dopnll2lm/image/upload/v1773007912/20260307_130123_nmfwec.jpg"><figcaption>Sap vapour rising in the sugar shack.</figcaption></figure>
-<p>But the highlight of the visit was the historical sugar shack. It's a structure from the early 20th century that they keep running to entertain guests. The gentleman tending the fire told us it was the first boil of the year. The sweet vapour of evaporating sap permeated the air in and around the shack. It was very special, like being inside a cloud of maple syrup.</p>]]></content:encoded>
-            <category>sugar bush</category>
-            <category>ottawa</category>
-            <category>outing</category>
-        </item>
-        <item>
-            <title><![CDATA[Rock, paper, scissors]]></title>
-            <link>https://igorcasmarques.github.io/blog/rock-paper-scissors</link>
-            <guid>https://igorcasmarques.github.io/blog/rock-paper-scissors</guid>
-            <pubDate>Mon, 02 Mar 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Kindness always wins.]]></description>
-            <content:encoded><![CDATA[<p>Lately, I've been under pressure at work. Some of this pressure is caused by people who themselves are under pressure and take out their frustration on me.</p>
-<p>I believe this sort of trickle-down unkindness is a universal thing. Everyone who works experiences this at some point. I'm sorry if this sounds jaded.</p>
-<p>But personally, I refuse to perpetuate the cycle. I do my darnedest to keep my cool. Don't get defensive. Don't blame others. Focus on solutions and use words that uplift rather than tear down.</p>
-<p>I always ask myself, "If someone leaked the transcript of this interaction, would my conduct be irreproachable? Would my loved ones feel proud of how I reacted?"</p>
-<figure class="blog-figure"><img src="https://res.cloudinary.com/dopnll2lm/image/upload/v1772463747/20260302_095326_ocva94.jpg"><figcaption>I like how the light hits my curtains.</figcaption></figure>
-<p>I'm pushing forty. Technically middle-aged. I'm not naïve. I know anger is a powerful motivator. Anger can bring about change, even necessary change, like nothing else can. Maybe this is what the people who are angry with me think, that by being angry with me, they can spur me to become more competent.</p>
-<p>But I don't feel that way. I think anger is best directed at <em>systems</em>, not <em>individuals</em>. I've never solved—<em>really</em> solved—issues with people through anger. Quite the contrary. Some of my deepest regrets come from times when I failed to control my temper.</p>
-<p>Here's what I believe. Remember when we were kids and we'd play rock, paper, scissors, but add a random fourth element that always beat everything? I think mine was the t-rex. That's what kindness is to me. Yes, anger is useful, it can get stuff done, but it can't beat kindness.</p>
-<p>Kindness always wins.</p>]]></content:encoded>
-            <category>work</category>
-            <category>kindness</category>
-            <category>musings</category>
-        </item>
-        <item>
-            <title><![CDATA[Primeval Well]]></title>
-            <link>https://igorcasmarques.github.io/blog/primeval-well</link>
-            <guid>https://igorcasmarques.github.io/blog/primeval-well</guid>
-            <pubDate>Sun, 22 Feb 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Black metal and bluegrass go great together.]]></description>
-            <content:encoded><![CDATA[<p><a href="https://primevalwell.bandcamp.com/" target="_blank" rel="noopener noreferrer" class="">Primeval Well</a> headlined an intimate show at the <a href="https://avantgardebar.myshopify.com/" target="_blank" rel="noopener noreferrer" class="">Avant-Garde Bar</a> this past Saturday, February 21, 2026.</p>
-<figure class="blog-figure"><img src="https://res.cloudinary.com/dopnll2lm/image/upload/v1771816992/20260221_202713_gwhayt.jpg"><figcaption>My bathroom selfie at the Avant-Garde.</figcaption></figure>
-<p>The show opened with <a href="https://www.lastingtale.ca/" target="_blank" rel="noopener noreferrer" class="">Gróa Willing</a>, a local act that plays a sort of minimal, acoustic-only black metal. It was nice. Trance-like. They did four songs, which were all a little samey, but I liked it for what it was.</p>
-<p>Next up were <a href="https://www.facebook.com/Nirthal" target="_blank" rel="noopener noreferrer" class="">Nirthal</a>, also local and billed as "King Diamond worship." I didn't care much for their stuff, but others in the audience enjoyed it.</p>
-<p>Primeval Well played last. They were <strong>great</strong>. They played selections from their second LP, <a href="https://primevalwell.bandcamp.com/album/talkin-in-tongues-with-mountain-spirits" target="_blank" rel="noopener noreferrer" class=""><em>Talkin' in Tongues with Mountain Spirits</em></a> (2021). My favourite tracks were "She Flies Undead" and "Where All Things are Forgotten."</p>
-<figure class="blog-figure"><img src="https://res.cloudinary.com/dopnll2lm/image/upload/v1771819212/capital-noise/copy_of_20260221_224014_yhjmqw_ce734e.jpg"><figcaption>Primeval Well</figcaption></figure>
-<p>Primeval Well's shtick is mixing black metal and bluegrass, which sounds like a really strange pairing, but they make it work. They engage with Appalachian folk spirituality so earnestly, it elevates their brand of atmospheric black metal. Full marks from me.</p>
-<p>A special mention about <a href="https://daily.bandcamp.com/features/ryan-clackner-feature" target="_blank" rel="noopener noreferrer" class="">Ryan Clackner</a>, the band's guitarist, vocalist, and main creative force. You get a pretty good idea how inventive and well developed his playing is from the albums, but seeing it live is something else. And a great singer to boot. What a beast.</p>]]></content:encoded>
-            <category>primeval well</category>
-            <category>avant-garde bar</category>
-            <category>black metal</category>
-            <category>ottawa</category>
-            <category>music</category>
         </item>
     </channel>
 </rss>
